@@ -14,13 +14,6 @@ Passionné par la création de solutions web robustes, j’aide les jeunes start
 
 ---
 
-##  Projets remarquables
-- **[Nom du projet 1]** – Brève description du projet, technologies clés, ce que tu y as apporté
-- **[Nom du projet 2]** – Même format
-- *Ajoute ici d’autres projets selon tes priorités*
-
----
-
 ##  Me contacter
 - **LinkedIn** : https://www.linkedin.com/in/mouhcine-o-a255265a/
 
