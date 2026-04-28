@@ -1,23 +1,23 @@
-# Bonjour, je suis Mouhcine Ouaziz
+# Hello, I'm Mouhcine Ouaziz
 
-###  DEVOPS Spécialiste | Développeur Python et Ruby on Rails | Conseils pour startups | Montréal
+### DevOps Specialist | Python Developer | Startup Consulting | Montreal
 
-Passionné par la création de solutions web robustes, j’aide les jeunes startups à passer de l’idée à la réalisation concrète. Je combine une forte expertise technique avec une vision pragmatique du développement produit.
-
----
-
-##  Compétences clés
-- **Backend** : Python, Ruby on Rails, REST API, Microservices
-- **Frontend** : JavaScript, vue.js, ReactJS, NextJS, Stimulus, Hotwire
-- **DevOps & Outils** : Docker, CI/CD, Gitlab, Microsoft Devops ...
-- **Startup Tech** : MVP rapide, itérations agiles, scaling, product-market fit
+Passionate about creating saas solutions. I combine strong technical expertise with a pragmatic approach to product development.
 
 ---
 
-##  Me contacter
-- **LinkedIn** : https://www.linkedin.com/in/mouhcine-o-a255265a/
+## Key Skills
+- **Backend**: Python, Ruby on Rails, REST API, Microservices
+- **Frontend**: JavaScript, Vue.js, NextJS, Nuxtjs, Stimulus, Hotwire
+- **DevOps & Tools**: Docker, CI/CD, GitLab, Microsoft DevOps...
+- **Startup Tech**: Rapid MVP, agile iterations, scaling, product-market fit
 
 ---
 
-##  Licence
-La majorité de mes projets sont publiés sous [Licence souhaitée], favorisant la collaboration ouverte et éthique.
+## Contact Me
+- **LinkedIn**: https://www.linkedin.com/in/mouhcine-o-a255265a/
+
+---
+
+## License
+Most of my projects are published under [Desired License], promoting open and ethical collaboration.
